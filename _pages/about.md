@@ -1,6 +1,6 @@
 ---
 permalink: /about/
-title: "About"
+title: "Über mich"
 ---
 
 ## Herzlich willkommen!

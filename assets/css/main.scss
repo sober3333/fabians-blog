@@ -1,0 +1,395 @@
+---
+# Nur die Haupt-Sass-Datei braucht Front Matter
+search: false
+---
+
+@charset "utf-8";
+
+/* ==========================================================================
+   Schriften – lokal gehostet (keine Verbindung zu Google, DSGVO-freundlich)
+   ========================================================================== */
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("../fonts/source-serif-4-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("../fonts/source-serif-4-latin-wght-italic.woff2") format("woff2");
+}
+
+/* ==========================================================================
+   Theme-Variablen (überschreiben Minimal Mistakes)
+   ========================================================================== */
+
+$fmt-paper: #fbfaf7;
+$fmt-ink: #1c1d1f;
+$fmt-muted: #5d6166;
+$fmt-line: #e5e1d8;
+$fmt-accent: #1f5c66;      // Petrol
+$fmt-accent-dark: #143f46;
+$fmt-tint: #eef3f2;
+
+$sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+$serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+$global-font-family: $sans-serif;
+$header-font-family: $serif;
+
+$background-color: $fmt-paper;
+$text-color: $fmt-ink;
+$primary-color: $fmt-accent;
+$border-color: $fmt-line;
+$link-color: $fmt-accent;
+$link-color-hover: $fmt-accent-dark;
+$link-color-visited: $fmt-accent;
+$masthead-link-color: $fmt-ink;
+$masthead-link-color-hover: $fmt-accent;
+$navicon-link-color-hover: $fmt-accent;
+$footer-background-color: #f2efe8;
+$code-background-color: #f2efe8;
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* ==========================================================================
+   Grundlayout
+   ========================================================================== */
+
+html { font-size: 16px; }
+@include breakpoint($large) { html { font-size: 17px; } }
+
+body { -webkit-font-smoothing: antialiased; }
+
+h1, h2, h3, h4, .page__title, .archive__item-title {
+  font-family: $serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.page__content h2 {
+  border-bottom: none;
+  margin-top: 2.2em;
+}
+
+/* Fließtext von Essays in Serifenschrift – liest sich ruhiger */
+.layout--single .page__content {
+  font-family: $serif;
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+a { text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+
+/* Kopfzeile */
+.masthead {
+  background: rgba($fmt-paper, 0.92);
+  backdrop-filter: saturate(140%) blur(8px);
+  border-bottom: 1px solid $fmt-line;
+}
+.masthead__inner-wrap { padding-top: 0.9em; padding-bottom: 0.9em; }
+.site-title {
+  font-family: $serif;
+  font-weight: 600;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+.greedy-nav {
+  background: transparent;
+  a { font-size: 0.92rem; font-weight: 500; }
+  .visible-links a:before { background: $fmt-accent; height: 2px; }
+}
+
+/* Seitenleiste */
+.author__avatar img { max-width: 140px; border: none; padding: 0; }
+.author__name { font-family: $serif; }
+.author__bio { color: $fmt-muted; }
+
+/* Fußzeile */
+.page__footer {
+  margin-top: 4em;
+  border-top: 1px solid $fmt-line;
+  color: $fmt-muted;
+  footer { margin-top: 1.5em; }
+}
+.page__footer-copyright { font-size: 0.8rem; }
+
+/* Buttons */
+.btn--primary {
+  background: $fmt-accent;
+  border-radius: 999px;
+  padding: 0.7em 1.4em;
+  &:hover { background: $fmt-accent-dark; }
+}
+.btn--ghost {
+  background: transparent;
+  color: $fmt-accent;
+  border: 1px solid $fmt-accent;
+  border-radius: 999px;
+  padding: 0.7em 1.4em;
+  &:hover { background: $fmt-tint; color: $fmt-accent-dark; }
+}
+
+/* ==========================================================================
+   Startseite
+   ========================================================================== */
+
+.fmt-wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 1.25em;
+}
+
+.fmt-hero {
+  display: grid;
+  gap: 2em;
+  align-items: center;
+  padding: 3.5em 0 3em;
+  @include breakpoint($medium) {
+    grid-template-columns: 1fr 260px;
+    gap: 4em;
+    padding: 5em 0 4em;
+  }
+}
+.fmt-hero__kicker {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: $fmt-accent;
+  margin: 0 0 1em;
+}
+.fmt-hero__title {
+  font-family: $serif;
+  font-size: 2.3rem;
+  line-height: 1.12;
+  font-weight: 600;
+  margin: 0 0 0.6em;
+  @include breakpoint($large) { font-size: 3.1rem; }
+}
+.fmt-hero__lead {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: $fmt-muted;
+  max-width: 36em;
+  margin-bottom: 1.6em;
+}
+.fmt-hero__actions { display: flex; flex-wrap: wrap; gap: 0.75em; }
+.fmt-hero__actions .btn { margin: 0; }
+.fmt-hero__portrait {
+  order: -1;
+  @include breakpoint($medium) { order: 0; }
+  img {
+    width: 160px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+    @include breakpoint($medium) { width: 100%; border-radius: 4px; }
+  }
+}
+
+/* Kennzahlen */
+.fmt-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0;
+  border-top: 1px solid $fmt-line;
+  border-bottom: 1px solid $fmt-line;
+  margin-bottom: 4em;
+}
+.fmt-fact {
+  padding: 1.5em 1.25em 1.5em 0;
+  strong {
+    display: block;
+    font-family: $serif;
+    font-size: 2rem;
+    font-weight: 600;
+    color: $fmt-accent;
+    line-height: 1.1;
+  }
+  span { font-size: 0.88rem; color: $fmt-muted; }
+}
+
+/* Abschnittsköpfe */
+.fmt-section { margin-bottom: 4.5em; }
+.fmt-section__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1em;
+  margin-bottom: 1.5em;
+  h2 { margin: 0; font-size: 1.6rem; }
+  a { font-size: 0.9rem; font-weight: 500; white-space: nowrap; }
+}
+
+/* ==========================================================================
+   Karten (Startseite + Portfolio)
+   ========================================================================== */
+
+.fmt-cards {
+  display: grid;
+  gap: 1.5em;
+  grid-template-columns: 1fr;
+  @include breakpoint($medium) { grid-template-columns: repeat(2, 1fr); }
+  @include breakpoint($large) { grid-template-columns: repeat(3, 1fr); }
+}
+.fmt-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid $fmt-line;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: box-shadow 0.2s, transform 0.2s;
+  &:hover { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06); transform: translateY(-2px); }
+}
+.fmt-card__media {
+  background: #f2efe8;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  img { width: 100%; height: 100%; object-fit: cover; }
+  &--contain img { object-fit: contain; padding: 0.75em; }
+}
+.fmt-card__stat {
+  background: $fmt-tint;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.25em 1.5em;
+  strong {
+    font-family: $serif;
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: $fmt-accent;
+    line-height: 1.1;
+  }
+  span { font-size: 0.85rem; color: $fmt-muted; margin-top: 0.3em; }
+}
+.fmt-card__body {
+  padding: 1.25em 1.5em 1.5em;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.fmt-card__tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: $fmt-muted;
+  margin: 0 0 0.5em;
+}
+.fmt-card__title {
+  font-family: $serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0 0 0.5em;
+}
+.fmt-card__text {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: $fmt-muted;
+  margin: 0 0 1em;
+}
+.fmt-card__link {
+  margin-top: auto;
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none;
+  &:after { content: " →"; }
+  &:hover { text-decoration: underline; }
+}
+
+/* ==========================================================================
+   Essay-Liste
+   ========================================================================== */
+
+.fmt-essays { list-style: none; margin: 0; padding: 0; border-top: 1px solid $fmt-line; }
+.fmt-essay {
+  margin: 0;
+  border-bottom: 1px solid $fmt-line;
+  a {
+    display: grid;
+    gap: 0.3em;
+    padding: 1.4em 0;
+    text-decoration: none;
+    color: $fmt-ink;
+    @include breakpoint($medium) {
+      grid-template-columns: 7.5em 1fr;
+      gap: 2em;
+      align-items: baseline;
+    }
+    &:hover .fmt-essay__title { color: $fmt-accent; }
+  }
+}
+.fmt-essay__date { font-size: 0.82rem; color: $fmt-muted; font-variant-numeric: tabular-nums; }
+.fmt-essay__title {
+  font-family: $serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.3;
+  display: block;
+  transition: color 0.15s;
+}
+.fmt-essay__excerpt { display: block; font-size: 0.92rem; color: $fmt-muted; margin-top: 0.35em; line-height: 1.55; }
+
+/* ==========================================================================
+   Portfolio-Seite
+   ========================================================================== */
+
+.fmt-page-intro {
+  padding: 3em 0 2.5em;
+  h1 { font-size: 2.4rem; margin: 0 0 0.4em; }
+  p { font-size: 1.1rem; color: $fmt-muted; max-width: 40em; margin: 0; }
+}
+.fmt-group { margin-bottom: 3.5em; }
+.fmt-group > h2 {
+  font-size: 1.3rem;
+  margin: 0 0 1.2em;
+  padding-bottom: 0.5em;
+  border-bottom: 1px solid $fmt-line;
+}
+
+/* Breite Seiten ohne Theme-Container-Abstände */
+.layout--splash .page__content { font-family: $sans-serif; }
+.layout--splash .page__content > .fmt-wrap p { margin-top: 0; }
+
+/* Archiv-Listen etwas ruhiger */
+.archive__item-title { font-size: 1.3rem; }
+.archive__item-excerpt { color: $fmt-muted; }
+.page__meta { color: $fmt-muted; }
+
+/* ==========================================================================
+   Feinschliff: Theme-Absatzstile in Karten überschreiben, Kopfzeile ausrichten
+   ========================================================================== */
+
+.page__content .fmt-card p.fmt-card__tag,
+.page__content p.fmt-hero__kicker { font-size: 0.72rem; line-height: 1.4; }
+.page__content .fmt-card p.fmt-card__text { font-size: 0.92rem; }
+.page__content .fmt-card h3.fmt-card__title { font-size: 1.2rem; margin-top: 0; }
+.page__content .fmt-card__stat span,
+.page__content .fmt-fact span { font-size: 0.85rem; line-height: 1.4; }
+
+.layout--splash .masthead__inner-wrap,
+.layout--splash .page__footer footer { max-width: 1080px; padding-left: 1.25em; padding-right: 1.25em; }
+.page__content .fmt-card__stat--word strong { font-size: 1.7rem; }
+.archive__item-title a { text-decoration: none; &:hover { text-decoration: underline; } }
+@media (max-width: 47.99em) {
+  .fmt-card__stat { aspect-ratio: auto; padding: 1.75em 1.5em; }
+}

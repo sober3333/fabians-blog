@@ -1,7 +1,93 @@
 ---
-# You don't need to edit this file, it's empty on purpose.
-# Edit theme's home layout instead if you wanna make some changes
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-layout: home
-author_profile: true
+layout: splash
+title: "Fabian Meyer-Theobaldy"
+excerpt: "Unternehmenskommunikation, Philosophie und KI – Portfolio und Essays."
+author_profile: false
 ---
+
+<div class="fmt-wrap">
+
+  <section class="fmt-hero">
+    <div>
+      <p class="fmt-hero__kicker">Unternehmenskommunikation · Philosophie · KI</p>
+      <h1 class="fmt-hero__title">Kommunikation ist Handwerk.</h1>
+      <p class="fmt-hero__lead">
+        Ich bin Fabian Meyer-Theobaldy und arbeite seit über zehn Jahren in der
+        Unternehmenskommunikation internationaler Industrieunternehmen, heute als
+        Kommunikationschef. Hier zeige ich ausgewählte Arbeiten
+        und schreibe über Medien, KI und die Frage, was gute Kommunikation ausmacht.
+      </p>
+      <div class="fmt-hero__actions">
+        <a class="btn btn--primary" href="{{ '/portfolio/' | relative_url }}">Portfolio ansehen</a>
+        <a class="btn btn--ghost" href="{{ '/posts/' | relative_url }}">Essays lesen</a>
+      </div>
+    </div>
+    <div class="fmt-hero__portrait">
+      <img src="{{ '/assets/images/fmt-portrait.jpg' | relative_url }}" alt="Porträt von Fabian Meyer-Theobaldy" width="600" height="600">
+    </div>
+  </section>
+
+  <section class="fmt-facts" aria-label="Kennzahlen">
+    <div class="fmt-fact"><strong>10+ Jahre</strong><span>Unternehmenskommunikation</span></div>
+    <div class="fmt-fact"><strong>10k → 100k</strong><span>LinkedIn-Follower, Giesecke+Devrient</span></div>
+    <div class="fmt-fact"><strong>&lt;10k → 40k</strong><span>LinkedIn-Follower, hubergroup</span></div>
+    <div class="fmt-fact"><strong>M.A.</strong><span>Philosophie &amp; Politikwissenschaft</span></div>
+  </section>
+
+  <section class="fmt-section">
+    <div class="fmt-section__head">
+      <h2>Ausgewählte Arbeiten</h2>
+      <a href="{{ '/portfolio/' | relative_url }}">Ganzes Portfolio</a>
+    </div>
+    <div class="fmt-cards">
+      <article class="fmt-card">
+        <div class="fmt-card__stat"><strong>~100.000</strong><span>Follower beim Abschied – Start mit rund 10.000</span></div>
+        <div class="fmt-card__body">
+          <p class="fmt-card__tag">Social Media · Giesecke+Devrient</p>
+          <h3 class="fmt-card__title">LinkedIn als Leitkanal</h3>
+          <p class="fmt-card__text">Komplexe Technologiethemen verständlich für verschiedene Zielgruppen aufbereitet – von 2018 bis 2021.</p>
+          <a class="fmt-card__link" href="https://www.linkedin.com/company/giesecke-devrient/">Zum Kanal</a>
+        </div>
+      </article>
+      <article class="fmt-card">
+        <div class="fmt-card__media fmt-card__media--contain"><img src="{{ '/assets/images/teaser-idx-panel.jpg' | relative_url }}" alt="Ankündigung der Podiumsdiskussion im IDX München" loading="lazy"></div>
+        <div class="fmt-card__body">
+          <p class="fmt-card__tag">Podium · IDX München</p>
+          <h3 class="fmt-card__title">Wie generative KI die Arbeitswelt verändert</h3>
+          <p class="fmt-card__text">Diskussion über Chancen und Grenzen von GenAI in der Kommunikation, April 2024.</p>
+          <a class="fmt-card__link" href="https://idxyourstage.com/events/generative-ki-muenchen/">Zum Event</a>
+        </div>
+      </article>
+      <article class="fmt-card">
+        <div class="fmt-card__stat"><strong>&gt;5 %</strong><span>durchschnittliche Interaktionsrate</span></div>
+        <div class="fmt-card__body">
+          <p class="fmt-card__tag">Social Media · hubergroup</p>
+          <h3 class="fmt-card__title">Handgemachter Content statt Masse</h3>
+          <p class="fmt-card__text">LinkedIn-Kanal mit Team und Agentur neu aufgebaut: von unter 10.000 auf knapp 40.000 Follower in vier Jahren.</p>
+          <a class="fmt-card__link" href="https://www.linkedin.com/company/hubergroup/">Zum Kanal</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="fmt-section">
+    <div class="fmt-section__head">
+      <h2>Essays</h2>
+      <a href="{{ '/posts/' | relative_url }}">Alle Essays</a>
+    </div>
+    <ul class="fmt-essays">
+      {% for post in site.posts limit: 5 %}
+      <li class="fmt-essay">
+        <a href="{{ post.url | relative_url }}">
+          <span class="fmt-essay__date">{{ post.date | date: "%d.%m.%Y" }}</span>
+          <span>
+            <span class="fmt-essay__title">{{ post.title }}</span>
+            <span class="fmt-essay__excerpt">{{ post.excerpt | strip_html | truncatewords: 28 }}</span>
+          </span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+</div>

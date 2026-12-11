@@ -1,43 +1,114 @@
 ---
 permalink: /portfolio/
 title: "Portfolio"
+excerpt: "Ausgewählte Arbeiten aus über zehn Jahren Unternehmenskommunikation."
+layout: splash
 ---
 
-Auf dieser Seite stelle ich ausgewählte Medien-Snippets rund um meine Arbeit in der Unternehmenskommunikation zusammen.
+<div class="fmt-wrap">
 
-## CorpComm/Marketing-Portfolio
+  <header class="fmt-page-intro">
+    <h1>Portfolio</h1>
+    <p>Ausgewählte Arbeiten aus über zehn Jahren Unternehmenskommunikation: Social Media, Pressearbeit, digitale Plattformen und Auftritte.</p>
+  </header>
 
-### Newsletter Digitales Arbeiten
-Ganz frisch veröffentlicht: Mein <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=6911630162572779520">Newsletter auf LinkedIn</a>.
+  <section class="fmt-group">
+    <h2>Social Media &amp; Content</h2>
+    <div class="fmt-cards">
+      <article class="fmt-card">
+        <div class="fmt-card__stat"><strong>10k → ~100k</strong><span>LinkedIn-Follower, 2018 bis 2021</span></div>
+        <div class="fmt-card__body">
+          <p class="fmt-card__tag">Giesecke+Devrient</p>
+          <h3 class="fmt-card__title">LinkedIn für Giesecke+Devrient</h3>
+          <p class="fmt-card__text">2018 mit knapp 10.000 Followern übernommen, beim Abschied 2021 kurz vor 100.000. Im Team komplexe Themen verständlich für verschiedene Zielgruppen aufbereitet.</p>
+          <a class="fmt-card__link" href="https://www.linkedin.com/company/giesecke-devrient/">Zum Kanal</a>
+        </div>
+      </article>
+      <article class="fmt-card">
+        <div class="fmt-card__stat"><strong>&lt;10k → 40k</strong><span>Follower in vier Jahren · Interaktionsrate &gt;5 %</span></div>
+        <div class="fmt-card__body">
+          <p class="fmt-card__tag">hubergroup</p>
+          <h3 class="fmt-card__title">Social Media für hubergroup</h3>
+          <p class="fmt-card__text">Als Head of Global Corporate Communications den LinkedIn-Kanal mit Team und der Agentur <a href="https://nutshell.de">In A Nutshell</a> aufgebaut – mit Fokus auf handgemachte, hochwertige Formate.</p>
+          <a class="fmt-card__link" href="https://www.linkedin.com/company/hubergroup/">Zum Kanal</a>
+        </div>
+      </article>
+      <article class="fmt-card">
+        <div class="fmt-card__stat fmt-card__stat--word"><strong>Newsletter</strong><span>Digitales Arbeiten</span></div>
+        <div class="fmt-card__body">
+          <p class="fmt-card__tag">LinkedIn</p>
+          <h3 class="fmt-card__title">Newsletter „Digitales Arbeiten“</h3>
+          <p class="fmt-card__text">Mein eigener Newsletter auf LinkedIn über Werkzeuge und Kultur der digitalen Zusammenarbeit.</p>
+          <a class="fmt-card__link" href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=6911630162572779520">Newsletter abonnieren</a>
+        </div>
+      </article>
+    </div>
+  </section>
 
-### Social Media für hubergroup
-Als Head of Global Corporate Communications habe ich den <a href="https://www.linkedin.com/company/hubergroup/">LinkedIn-Kanal</a> in seiner heutigen Form entwickelt. Zusammen mit meinem Team und unserer Social Media-Agentur <a href="https://nutshell.de">In A Nutshell</a> habe ich einen performanten Kanal aufgebaut (Wachstum von unter 10.000 Followern auf knapp 40.000 in vier Jahren). Durchschnittliche Interaktionsrate >5%. 
-Besonderes Augenmerk haben wir auf handgemachte, hochwertige Content-Formate gelegt.
+  <section class="fmt-group">
+    <h2>Presse, Plattformen &amp; Prozesse</h2>
+    <div class="fmt-cards">
+      <article class="fmt-card">
+        <div class="fmt-card__stat fmt-card__stat--word"><strong>Pressesprecher</strong><span>hubergroup</span></div>
+        <div class="fmt-card__body">
+          <p class="fmt-card__tag">hubergroup</p>
+          <h3 class="fmt-card__title">Pressearbeit für hubergroup</h3>
+          <p class="fmt-card__text">Verantwortung für die Pressearbeit des Unternehmens als Sprecher.</p>
+          <a class="fmt-card__link" href="https://www.hubergroup.com/de/en/news/press-releases">Zu den Pressemitteilungen</a>
+        </div>
+      </article>
+      <article class="fmt-card">
+        <div class="fmt-card__stat fmt-card__stat--word"><strong>Relaunch</strong><span>Website &amp; Content-Plattform</span></div>
+        <div class="fmt-card__body">
+          <p class="fmt-card__tag">Giesecke+Devrient</p>
+          <h3 class="fmt-card__title">Website und „Spotlight“ für G+D</h3>
+          <p class="fmt-card__text">Inhaltliche Leitung des Website-Relaunchs und Verantwortung für den Launch der Content-Plattform <a href="https://www.gi-de.com/de/spotlight">Spotlight</a>.</p>
+          <a class="fmt-card__link" href="https://gi-de.com">Zur Website</a>
+        </div>
+      </article>
+      <article class="fmt-card">
+        <div class="fmt-card__stat fmt-card__stat--word"><strong>Scompler</strong><span>Rollout &amp; Redaktionssteuerung</span></div>
+        <div class="fmt-card__body">
+          <p class="fmt-card__tag">hubergroup</p>
+          <h3 class="fmt-card__title">Rollout von Scompler</h3>
+          <p class="fmt-card__text">Für mich das stärkste Tool zur Steuerung der Unternehmenskommunikation: sehr anpassbar und bei Freigaben unübertroffen. Braucht Einarbeitung, kann aber viel verändern.</p>
+          <a class="fmt-card__link" href="https://scompler.com">Mehr zu Scompler</a>
+        </div>
+      </article>
+    </div>
+  </section>
 
-### Pressesprecher für hubergroup
-Siehe <a href="https://www.hubergroup.com/de/en/news/press-releases">Unternehmens-Website</a> 
+  <section class="fmt-group">
+    <h2>Auftritte &amp; Veröffentlichungen</h2>
+    <div class="fmt-cards">
+      <article class="fmt-card">
+        <div class="fmt-card__media fmt-card__media--contain"><img src="{{ '/assets/images/teaser-idx-panel.jpg' | relative_url }}" alt="Ankündigung der Podiumsdiskussion im IDX München" loading="lazy"></div>
+        <div class="fmt-card__body">
+          <p class="fmt-card__tag">Podium · 25.04.2024</p>
+          <h3 class="fmt-card__title">Podiumsdiskussion zu generativer KI</h3>
+          <p class="fmt-card__text">Diskussion im IDX München darüber, wie generative KI die Arbeitswelt verändert.</p>
+          <a class="fmt-card__link" href="https://idxyourstage.com/events/generative-ki-muenchen/">Zum Event</a>
+        </div>
+      </article>
+      <article class="fmt-card">
+        <div class="fmt-card__media fmt-card__media--contain"><img src="{{ '/assets/images/teaser-wuv.jpg' | relative_url }}" alt="Ausriss des W&amp;V-Artikels zur virtuellen Kollaboration" loading="lazy"></div>
+        <div class="fmt-card__body">
+          <p class="fmt-card__tag">Interview · W&amp;V</p>
+          <h3 class="fmt-card__title">Virtuelle Zusammenarbeit mit der Agentur</h3>
+          <p class="fmt-card__text">Interview zur digitalen Zusammenarbeit zwischen Agentur und Unternehmen während der Corona-Zeit.</p>
+          <a class="fmt-card__link" href="https://www.wuv.de/Archiv/Wie-die-virtuelle-Kollaboration-mit-dem-Kunden-gelingt">Zum Bericht</a>
+        </div>
+      </article>
+      <article class="fmt-card">
+        <div class="fmt-card__media fmt-card__media--contain"><img src="{{ '/assets/images/teaser-rechtskultur.jpg' | relative_url }}" alt="Titel des Beitrags in der Zeitschrift Rechtskultur" loading="lazy"></div>
+        <div class="fmt-card__body">
+          <p class="fmt-card__tag">Wissenschaft · Rechtskultur</p>
+          <h3 class="fmt-card__title">Überwachen und Strafen im bayerischen Zuchthaus</h3>
+          <p class="fmt-card__text">Wissenschaftlicher Beitrag in der „Zeitschrift für europäische Rechtsgeschichte“, gemeinsam mit meiner Frau verfasst.</p>
+          <a class="fmt-card__link" href="https://intrechtdok.de/receive/mir_mods_00009895">Zum Dokument</a>
+        </div>
+      </article>
+    </div>
+  </section>
 
-### Rollout Scompler für hubergroup
-Persönlich halte ich <a href="https://scompler.com">Scompler</a> für das aktuell beste Tool zur Steuerung von Aktivitäten in der Unternehmenskommunikation. Umfangreich, sehr anpassbar, vor allem hinsichtlich Freigaben unübertroffen. Erfordert etwas Einarbeitung, aber kann ein echter Game-Changer sein. 
-
-### Podiums-Diskussion zu Generativer KI
-![IDX Panel Fabian Meyer-Theobaldy](<../assets/images/IDX Panel Munich.png>)
-Am 25.4.2024 hatte ich die Gelegenheit an einer sehr spannenden Podiumsdiskussion im IDX in München teilzunehmen.   
-<a href="https://idxyourstage.com/events/generative-ki-muenchen/">Link zum Event</a> 
-
-### LinkedIn für Giesecke+Devrient
-Den Kanal <a href="https://www.linkedin.com/company/giesecke-devrient/">Giesecke+Devrient </a> habe ich 2018 mit knapp 10.000 Follower übernommen. Nach meinem Ausscheiden 2021 stand er dann kurz vor den 100.000. Auch hier haben wir es im Team gut geschafft, komplexe Themen gut verständlich für verschiedene Zielgruppen aufzubereiten. 
-
-### Website für Giesecke+Devrient
-Für G+D habe ich inhaltlich den Relaunch der <a href="https://gi-de.com">Website</a> geleitet und war für den Launch der Content-Plattform <a href="https://www.gi-de.com/de/spotlight">Spotlight</a> verantwortlich.  
-
-### Artikel in der W&V zur digitalen Arbeitswelt
-![WUV Remote Work](<../assets/images/wuv remote work.png>)
-Interview zu digitaler Zusammenarbeit zwischen Agentur und Unternehmen (während Corona) in der W&V.  
-<a href="https://www.wuv.de/Archiv/Wie-die-virtuelle-Kollaboration-mit-dem-Kunden-gelingt">Link zum Bericht</a>
-
-### Beitrag in "Rechtskultur". Zeitschrift für europäische Rechtsgeschichte
-![Rechtskultur Fabian Meyer-Theobaldy](<../assets/images/ueberwachen und strafen.png>)
-Ein wissenschaftlicher Beitrag, zusammen mit meiner Frau verfasst.  
-<a href="https://intrechtdok.de/receive/mir_mods_00009895">Link zum Dokument</a> 
-
+</div>
