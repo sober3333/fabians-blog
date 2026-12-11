@@ -416,3 +416,67 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
   a:hover { color: $fmt-lilac; }
   .social-icons .fa-linkedin, .social-icons .fa-rss-square, .social-icons .fas, .social-icons .fa-solid { color: $fmt-lilac; }
 }
+
+/* ==========================================================================
+   Fallbeispiele (Portfolio)
+   ========================================================================== */
+
+.fmt-cases { margin-bottom: 4.5em; border-top: 1px solid $fmt-line; }
+.fmt-case {
+  display: grid;
+  gap: 1.25em;
+  padding: 2.5em 0;
+  border-bottom: 1px solid $fmt-line;
+  @include breakpoint($large) { grid-template-columns: 22em 1fr; gap: 3.5em; }
+}
+.fmt-case__num {
+  display: block;
+  font-family: $serif;
+  font-size: 2.4rem;
+  font-weight: 600;
+  line-height: 1;
+  color: $fmt-accent;
+  margin-bottom: 0.4em;
+}
+.page__content p.fmt-case__tag {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: $fmt-muted;
+  margin: 0 0 0.6em;
+  line-height: 1.5;
+}
+.page__content h2.fmt-case__title {
+  font-size: 1.55rem;
+  line-height: 1.25;
+  margin: 0;
+}
+.fmt-case__body {
+  margin: 0;
+  dt {
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: $fmt-accent;
+    margin: 0 0 0.35em;
+  }
+  dd {
+    font-family: $serif;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    margin: 0 0 1.3em;
+    &:last-child { margin-bottom: 0; }
+  }
+}
+
+/* Platzhalter im Entwurf – vor dem Livegang entfernen */
+mark.fmt-todo {
+  background: #fff1a8;
+  color: #4a3b00;
+  font-family: $sans-serif;
+  font-size: 0.88em;
+  padding: 0.05em 0.3em;
+  border-radius: 3px;
+}
