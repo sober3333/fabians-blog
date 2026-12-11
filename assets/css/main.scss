@@ -35,13 +35,15 @@ search: false
    Theme-Variablen (überschreiben Minimal Mistakes)
    ========================================================================== */
 
-$fmt-paper: #fbfaf7;
-$fmt-ink: #1c1d1f;
-$fmt-muted: #5d6166;
-$fmt-line: #e5e1d8;
-$fmt-accent: #1f5c66;      // Petrol
-$fmt-accent-dark: #143f46;
-$fmt-tint: #eef3f2;
+$fmt-paper: #faf9fc;
+$fmt-ink: #14111a;
+$fmt-muted: #46424f;
+$fmt-line: #dcd6e6;
+$fmt-accent: #4a2380;      // Tiefes Violett
+$fmt-accent-dark: #2e1257;
+$fmt-tint: #f1ecf8;
+$fmt-night: #1d1130;      // Aubergine für dunkle Flächen
+$fmt-lilac: #cdb8f2;      // helles Lila auf dunklem Grund
 
 $sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 $serif: "Source Serif 4", Georgia, "Times New Roman", serif;
@@ -58,8 +60,8 @@ $link-color-visited: $fmt-accent;
 $masthead-link-color: $fmt-ink;
 $masthead-link-color-hover: $fmt-accent;
 $navicon-link-color-hover: $fmt-accent;
-$footer-background-color: #f2efe8;
-$code-background-color: #f2efe8;
+$footer-background-color: $fmt-night;
+$code-background-color: #f1ecf8;
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
@@ -256,7 +258,7 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
   &:hover { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06); transform: translateY(-2px); }
 }
 .fmt-card__media {
-  background: #f2efe8;
+  background: #efeaf5;
   aspect-ratio: 16 / 9;
   display: flex;
   align-items: center;
@@ -392,4 +394,25 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 .archive__item-title a { text-decoration: none; &:hover { text-decoration: underline; } }
 @media (max-width: 47.99em) {
   .fmt-card__stat { aspect-ratio: auto; padding: 1.75em 1.5em; }
+}
+
+/* ==========================================================================
+   Kontrast-Variante: dunkle Kennzahl-Flächen und Fußzeile
+   ========================================================================== */
+
+.fmt-card__stat {
+  background: linear-gradient(135deg, $fmt-night 0%, #3a1d66 100%);
+  strong { color: #fff; }
+}
+.page__content .fmt-card__stat span { color: $fmt-lilac; }
+.fmt-card { border-color: #d3cbe1; }
+.fmt-hero__kicker { color: $fmt-accent; }
+.fmt-fact strong { color: $fmt-accent; }
+
+.page__footer {
+  border-top: none;
+  color: #c9c0d8;
+  a, .page__footer-follow .social-icons a { color: #f3eefb; }
+  a:hover { color: $fmt-lilac; }
+  .social-icons .fa-linkedin, .social-icons .fa-rss-square, .social-icons .fas, .social-icons .fa-solid { color: $fmt-lilac; }
 }
